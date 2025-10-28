@@ -1,0 +1,896 @@
+@media screen and (max-width: 1730px) {
+  .tour__trip {
+    overflow-x: hidden;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .container {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+  .reason1 {
+    top: 60px;
+    left: 35px;
+  }
+  .reason1 .reason__number {
+    margin-bottom: 25px;
+  }
+  .reason2 {
+    top: 335px;
+    left: 300px;
+  }
+  .reason2 .reason__number {
+    margin-top: 25px;
+  }
+  .reason3 {
+    top: 65px;
+    left: 630px;
+  }
+  .reason3 .reason__number {
+    margin-bottom: 25px;
+  }
+  .reason4 {
+    top: 320px;
+    left: 853px;
+  }
+  .reason4 .reason__number {
+    margin-top: 25px;
+  }
+  .container .three {
+    left: 535px;
+  }
+}
+
+@media screen and (max-width: 1100px) {
+  .way-tour__trip {
+    left: 600px;
+  }
+  .photo__gallery .container .carousel-inner .one {
+    top: 51px;
+    left: 20px;
+  }
+  .photo__gallery .container .carousel-inner .two {
+    left: 420px;
+    top: 0;
+  }
+  .photo__gallery .container .carousel-inner .three {
+    display: none;
+  }
+  .photo__gallery .container .carousel-inner .four {
+    right: 20px;
+    top: 0;
+  }
+  .photo__gallery .container .carousel-inner .five {
+    left: 380px;
+    top: 204px;
+  }
+  .reasons-to-go .reason__number {
+    width: 49px;
+    height: 49px;
+  }
+  .reasons-to-go .reasons__way .reasons__way-svg {
+    display: none;
+  }
+  .reasons-to-go .reasons__way .svg-for-Mobile {
+    top: -32px;
+    display: block;
+    transform: scale(1.1) rotate(0deg);
+    left: calc(50% - 564px);
+  }
+  .reasons-box {
+    position: absolute;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-row-gap: 50px;
+    top: 0;
+    width: 100%;
+  }
+  .reasons-box .reason {
+    position: unset;
+    justify-self: center;
+  }
+}
+
+@media screen and (max-width: 1050px) {
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  .about__iceland .white-bg-square img {
+    max-width: 100%;
+  }
+  .tour__programm .container .white-bg-square {
+    width: 350px;
+    height: 400px;
+  }
+  .tour__programm .container .white-bg-square img {
+    left: 50px;
+    max-width: 100%;
+  }
+  .tour__programm .container .tour__program-item {
+    max-width: 400px;
+  }
+  .tour__programm .container .tour__program-item .tour__program-day {
+    margin-bottom: 30px;
+  }
+  .tour__programm .container .tour__program-item .tour__program-title {
+    margin-bottom: 15px;
+  }
+  .tour__program-download {
+    margin-top: 30px;
+  }
+  .iceland__places .white-bg-square img {
+    max-width: 100%;
+  }
+}
+
+@media screen and (max-width: 1037px) {
+  .photo__gallery .container .carousel-inner .one {
+    top: 51px;
+    left: 130px;
+  }
+  .photo__gallery .container .carousel-inner .two {
+    display: none;
+  }
+  .photo__gallery .container .carousel-inner .four {
+    right: 130px;
+    top: 0;
+  }
+  .photo__gallery .container .carousel-inner .five {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 1015px) {
+  .review__slider .slider-container .review .reviewer__name {
+    margin-bottom: 24px;
+  }
+  .review__slider .slider-container .review .number-of-reviewer {
+    margin-bottom: 30px;
+  }
+  .review__slider .slider-container .review .reviewer__opinion {
+    max-width: 350px;
+    max-height: 200px;
+    overflow-y: scroll;
+  }
+  .review__slider .slider-container .review img {
+    max-height: 300px;
+    max-width: 300px;
+  }
+  .review__slider .slider__controls-review div {
+    padding: 16px;
+  }
+  .review__slider .slider__controls-review div svg {
+    width: 16px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .reasons-to-go .reasons__way svg {
+    top: 4px;
+    position: relative;
+    left: calc(50% - 1206px);
+    transform: translate(1px, 1px) scale(1.6) rotate(-11deg);
+  }
+  .tour__trip .container .tour__trip-title {
+    font-size: 50px;
+    margin-left: 29px;
+  }
+  .tour__trip .container .tour__trip-description {
+    font-size: 30px;
+  }
+  .way-tour__trip {
+    left: 520px;
+    top: 245px;
+    z-index: -1;
+  }
+  .iceland__places .container .white-bg-square {
+    width: 300px;
+    height: 289px;
+  }
+  .iceland__places .container .white-bg-square img {
+    left: -50px;
+  }
+  .iceland__places .container .about-place-under-title {
+    max-width: 350px;
+  }
+}
+
+@media screen and (max-width: 950px) {
+  .reasons-to-go .reasons__way svg {
+    top: 16px;
+    position: relative;
+    left: calc(50% - 1206px);
+    transform: translate(1px, 1px) scale(1.5) rotate(-11deg);
+  }
+  .about__iceland .white-bg-square {
+    width: 300px;
+    height: 350px;
+  }
+  .photo__gallery .container .carousel-inner .one {
+    left: 30px;
+  }
+  .photo__gallery .container .carousel-inner .four {
+    right: 30px;
+  }
+  .menu {
+    display: none;
+  }
+
+  .burger-checkbox {
+    position: absolute;
+    visibility: hidden;
+  }
+  .burger-menu {
+    cursor: pointer;
+    display: block;
+    position: relative;
+    border: none;
+    background: transparent;
+    width: 40px;
+    height: 26px;
+  }
+  .burger::before,
+  .burger::after {
+    content: '';
+    left: 0;
+    position: absolute;
+    display: block;
+    width: 100%;
+    height: 4px;
+    border-radius: 10px;
+    background: #000;
+  }
+
+  .burger::before {
+    top: 0;
+    box-shadow: 0 11px 0 #000;
+    transition: box-shadow 0.3s 0.15s, top 0.3s 0.15s, transform 0.3s;
+  }
+  .burger::after {
+    bottom: 0;
+    transition: bottom 0.3s 0.15s, transform 0.3s;
+    background-color: #000;
+  }
+  .burger-checkbox:checked + .burger::before {
+    top: 11px;
+    transform: rotate(45deg);
+    box-shadow: 0 6px 0 rgba(0, 0, 0, 0);
+    transition: box-shadow 0.15s, top 0.3s, transform 0.3s 0.15s;
+  }
+  .burger-checkbox:checked + .burger::after {
+    bottom: 11px;
+    transform: rotate(-45deg);
+    transition: bottom 0.3s, transform 0.3s 0.15s;
+  }
+
+  .menu-adaptive {
+    position: fixed;
+    top: 0;
+    right: -250px;
+    width: 250px;
+    height: 100%;
+    background: #2c2c2c;
+    transition: right 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+
+  .menu__link {
+    color: #fff;
+  }
+
+  .tour__trip-button {
+    display: none;
+  }
+
+  .btn-adaptive {
+    display: flex;
+  }
+
+  .menu-adaptive.open {
+    right: 0;
+  }
+
+  .menu-adaptive__list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .iceland__places .container {
+    flex-direction: column;
+    align-items: center;
+    gap: 41px;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .tour__programm .container {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+  .tour__programm .container .white-bg-square {
+    display: none;
+  }
+  .tour__programm .container .white-bg-square2 {
+    display: block;
+    margin-bottom: 25px;
+  }
+  .tour__programm .container .tour__program-item {
+    max-width: 500px;
+    margin-bottom: 41px;
+  }
+  .tour__programm .container .tour__program-item .tour__program-day {
+    margin-bottom: 40px;
+  }
+  .tour__programm .container .tour__program-item .tour__program-title {
+    margin-bottom: 25px;
+  }
+  .tour__programm .container .tour__program-download {
+    margin-top: 41px;
+  }
+}
+
+@media screen and (max-width: 880px) {
+  .btn__watch {
+    gap: 0;
+  }
+
+  .tour__trip {
+    background-image: url('/assets/images/iceland_photo1.png');
+    background-repeat: no-repeat;
+    padding-bottom: 85px;
+  }
+  .tour__trip-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .tour__trip .container .tour__tripe-image {
+    display: none;
+  }
+  .tour__trip-container .tour__trip-title {
+    color: #ffffff;
+    font-size: 30px;
+    order: 2;
+    margin-bottom: 109px;
+  }
+  .tour__trip-container .btn-adaptive {
+    font-size: 15px;
+    order: 3;
+    margin-bottom: 220px;
+    margin-top: 61px;
+  }
+  .tour__trip-container .btn-adaptive .btn__watch-icon {
+    padding: 15px;
+  }
+  .tour__trip-container .btn__booking {
+    order: 6;
+    float: unset;
+    margin: unset;
+    margin-top: 103px;
+  }
+  .tour__trip-container .tour__trip-description {
+    order: 4;
+    margin-bottom: 109px;
+    margin-top: 30px;
+  }
+
+  .tour__trip-container .tour__trip-description .white {
+    color: #2c2c2c;
+  }
+
+  .tour__trip-container .way-tour__trip {
+    display: none;
+  }
+  .tour__trip-container .way2FirstBlock {
+    display: block;
+    position: relative;
+    order: 5;
+    width: 100%;
+    height: 112px;
+    left: calc(50% - 155px);
+  }
+  .tour__trip-container .way2FirstBlock .svg {
+    position: absolute;
+    top: 0;
+    left: 15px;
+  }
+  .tour__trip-container .way2FirstBlock .date {
+    max-width: 115px;
+    font-size: 14px;
+    font-family: 'Montserrat-Medium', sans-serif;
+    color: #2c2c2c;
+    line-height: 1.5;
+    position: absolute;
+    top: 125px;
+    left: 13px;
+    max-width: 200px;
+    text-align: left;
+  }
+  .tour__trip-container .way2FirstBlock .price {
+    max-width: 115px;
+    font-size: 14px;
+    font-family: 'Montserrat-Medium', sans-serif;
+    color: #2c2c2c;
+    line-height: 1.5;
+    position: absolute;
+    top: -20px;
+    left: 76px;
+    max-width: 100px;
+    text-align: left;
+  }
+  .tour__trip-container .way2FirstBlock .places-left {
+    max-width: 115px;
+    font-size: 14px;
+    font-family: 'Montserrat-Medium', sans-serif;
+    color: #2c2c2c;
+    line-height: 1.5;
+    position: absolute;
+    top: -50px;
+    left: 236px;
+    max-width: 110px;
+    text-align: left;
+  }
+  .about__iceland .container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .about__iceland .iceland-title {
+    display: none;
+  }
+  .about__iceland .iceland-title.iceland-title2 {
+    display: block;
+    margin-bottom: 41px;
+  }
+  .about__iceland .white-bg-square {
+    margin-bottom: 35px;
+  }
+  .reasons-to-go .reasons__title {
+    font-size: 25px;
+    margin-bottom: 40px;
+  }
+
+  .reasons-to-go .reasons-box {
+    grid-template-columns: 1fr;
+    grid-row-gap: 50px;
+    top: 0;
+  }
+  .reasons-to-go .reasons-box .reason {
+    position: unset;
+    justify-self: center;
+    max-width: 241px;
+  }
+
+  .tour__program-info {
+    padding-top: 25px;
+  }
+
+  .reviews .container {
+    max-width: 600px;
+    height: 100%;
+  }
+  .reviews .review__slider {
+    padding: 40px 13px;
+    max-height: 860px;
+  }
+  .reviews .review__slider .slider-container .review {
+    margin-bottom: unset;
+  }
+  .reviews .review__slider .slider-container .review .reviewer-opinion {
+    max-width: unset;
+    height: 210px;
+    margin-bottom: 24px;
+  }
+  .reviews .review__slider .slider-container .review img {
+    position: unset;
+    vertical-align: unset;
+    margin: unset;
+    margin-bottom: 68px;
+  }
+  .reviews .slider__controls-review {
+    position: unset;
+  }
+  .success-order {
+    width: 400px;
+    height: 421px;
+    font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 740px) {
+  .photo__gallery .container .carousel-inner .one {
+    left: 10px;
+  }
+  .photo__gallery .container .carousel-inner .four {
+    right: 10px;
+  }
+  .travel__video-img {
+    height: 300px;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .photo__gallery .container .carousel-inner .one {
+    left: 0;
+    bottom: 0;
+  }
+  .photo__gallery .container .carousel-inner .four {
+    display: none;
+  }
+  .photo__gallery .container .carousel-inner .carousel-item .one {
+    object-view-box: inset(0% 20% 0% 10%);
+    height: 430px;
+    left: calc(50% - 152px);
+  }
+  .map img {
+    width: 290px;
+  }
+  .map__title {
+    left: 150px;
+    top: 150px;
+  }
+  .map__svg {
+    transform: scale(0.7);
+    left: 30px;
+    top: 60px;
+  }
+  .map div {
+    width: 24px;
+    height: 24px;
+    font-size: 12px;
+  }
+  .map .map-point1 {
+    left: 43px;
+    top: 88px;
+  }
+  .map .map-point2 {
+    left: 76px;
+    top: 130px;
+  }
+  .map .map-point3 {
+    left: 61px;
+    top: 154px;
+  }
+  .map .map-point4 {
+    left: 57px;
+    top: 187px;
+  }
+  .map .activeMapPoint {
+    background-color: #00a8d2;
+    width: 26px;
+    height: 26px;
+  }
+  .map .map-point5 {
+    left: 114px;
+    top: 194px;
+  }
+  .travel__video-img {
+    max-height: 500px;
+  }
+  .travel__video .iceland__video {
+    width: 1110px;
+    height: 500px;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .footer__container {
+    flex-direction: column;
+    gap: 25px;
+  }
+  .about__iceland .container {
+    padding-left: 0;
+  }
+  .about__iceland .container .white-bg-square {
+    width: 231px;
+    height: 248px;
+  }
+  .about__iceland .container .white-bg-square img {
+    top: 42px;
+    width: 266px;
+    left: 25px;
+  }
+  .about__iceland .container .iceland-under-title {
+    margin-left: 15px;
+  }
+  .iceland__places .iceland__places-title {
+    font-size: 30px;
+    max-width: 270px;
+    margin: 0 auto;
+    margin-bottom: 40px;
+  }
+  .iceland__places .map {
+    margin-bottom: 41px;
+  }
+  .about__iceland .white-bg-square {
+    width: 233px;
+    height: 261px;
+  }
+  .tour__programm .container .white-bg-square {
+    width: 245px;
+    height: 275px;
+  }
+  .tour__programm .container .white-bg-square img {
+    top: 22px;
+    left: 30px;
+  }
+  .reviews .review__slider .slider-container .review img {
+    max-height: 264px;
+    max-width: 264px;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .header {
+    padding: 30px 0 21px 0;
+  }
+  .booking {
+    padding: 38px 0 80px 0;
+  }
+  .booking .booking-title {
+    font-size: 25px;
+    margin: 0 auto 35px auto;
+    max-width: 290px;
+  }
+  .booking .booking-journey {
+    max-width: 290px;
+  }
+  .booking .booking-journey .for-radio-inputs {
+    gap: 13px;
+  }
+  .booking .booking-journey .for-radio-inputs div {
+    width: 30px;
+    height: 30px;
+    font-size: 17.3px;
+  }
+  .booking .booking-journey .input-text {
+    padding: 15px;
+    width: 290px;
+  }
+  .booking .booking-journey button {
+    width: 290px;
+  }
+  .iceland__places .iceland__places-title {
+    font-size: 25px;
+  }
+  .iceland__places .container .white-bg-square {
+    width: 218px;
+    height: 211px;
+  }
+  .iceland__places .container .white-bg-square img {
+    max-width: 237px;
+    top: 22px;
+  }
+  .iceland__places .about__place .about__place-title {
+    font-size: 20px;
+    margin-bottom: 40px;
+  }
+  .iceland__places .about__place .about__place-description {
+    font-size: 14px;
+    margin-bottom: 40px;
+  }
+  .menu.open .menu__list {
+    margin-top: 150px;
+    gap: 50px;
+  }
+  .menu.open .menu__list .menu__item .menu__link {
+    font-size: 30px;
+  }
+  .tour__trip {
+    padding-bottom: 80px;
+  }
+  .tour__trip .container .tour__trip-title {
+    margin: 55px 0 34px 0;
+  }
+  .tour__trip .container .btn__watch {
+    margin: 0 0 440px 0;
+  }
+  .tour__trip .container .tour__trip-description {
+    margin: 0 0 109px 0;
+  }
+  .success-order {
+    width: 300px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    height: 320px;
+  }
+  .success-order .title-tanks {
+    font-size: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+  }
+  .success-order .under-title-tanks {
+    font-size: 10px;
+    max-width: 215px;
+    margin-bottom: 50px;
+  }
+  .success-order #btn-back-to-main {
+    width: 206px;
+    height: 44px;
+    font-size: 14px;
+  }
+  .about__iceland {
+    padding-bottom: 50px;
+    padding-top: 80px;
+  }
+  .about__iceland .container .iceland__iceland-title2 {
+    font-size: 25px;
+  }
+  .reasons-to-go {
+    height: 100%;
+    padding-bottom: 50px;
+    padding-top: 50px;
+  }
+  .reasons-to-go .container .reasons__title {
+    font-size: 25px;
+    max-width: 260px;
+  }
+  .iceland__places {
+    padding-bottom: 40px;
+    padding-top: 50px;
+  }
+  .tour__programm {
+    padding-bottom: 50px;
+    padding-top: 40px;
+  }
+  .tour__programm .tour__programm-title {
+    margin-bottom: 40px;
+  }
+  .reviews {
+    padding-bottom: 40px;
+    padding-top: 50px;
+  }
+  .reviews .reviews-title {
+    margin-bottom: 40px;
+  }
+  .photo__gallery {
+    padding-bottom: 40px;
+    padding-top: 40px;
+  }
+  .photo__gallery .photo__gallery-title {
+    margin-bottom: 36px;
+  }
+  .footer {
+    padding-bottom: 40px;
+    padding-top: 40px;
+  }
+  .travel__video {
+    padding-bottom: 40px;
+    padding-top: 40px;
+  }
+  .travel__video-img {
+    height: 241px;
+  }
+  .travel__video .iceland__video {
+    height: 241px;
+  }
+  .travel__video .btn__watch {
+    font-size: 13px;
+    color: #ffffff;
+    max-width: 280px;
+  }
+
+  .travel__video .btn__watch .btn__watch-icon {
+    padding: 15px 14px 14px 17px;
+  }
+  .travel__video .btn__watch .btn__watch-icon .btn__watch-icon-svg {
+    width: 9px;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .tour__trip .container .btn__watch {
+    margin: 0 0 387px 0;
+  }
+
+  .tour__programm .container .white-bg-square img {
+    max-width: 300px;
+    max-height: 275px;
+    overflow-x: hidden;
+  }
+
+  .tour__program-info {
+    font-size: 14px;
+  }
+
+  
+}
+
+@media screen and (max-width: 352px) {
+    .tour__trip {
+    background-image: url('/assets/images/iceland_mobile.png');
+  }
+
+  .about__iceland-title{
+    font-size: 28px;
+    order: 1;
+  padding-left: 15px;
+  margin-bottom: 25px;
+  }
+.about__iceland-description {
+  padding-left: 15px;
+order: 3;
+}
+  .white-bg-square {
+    order: 2;
+  }
+
+  .header {
+    position: fixed;
+    width: 100%;
+    z-index: 999;
+  }
+
+  .tour__trip .container .way2FirstBlock .places-left {
+    top: -70px;
+  }
+
+  .tour__trip-container .tour__trip-title {
+    color: #ffffff;
+    font-size: 30px;
+    order: 2;
+    padding-top: 50px;
+    margin-bottom: 0;
+  }
+
+  .tour__trip .container .btn__watch {
+    margin: 0;
+  }
+
+  .about-web {
+    display: none;
+  }
+
+  .about-adaptive {
+    display: block;
+  }
+}
+
+@media screen and (max-width: 325px) {
+
+.position-relative {
+
+  margin: 30px 0;
+}
+
+.invalid-tooltip {
+  font-size: 13px; !important
+   margin-bottom: 10px;
+}
+
+    .booking .booking-journey .for-radio-inputs div {
+      width: 100%;
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+
+
+
+  .tour__trip-container .tour__trip-description {
+    font-size: 30px;
+  }
+
+  .success-order {
+    width: 250px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    height: 320px;
+    font-size: 15px;
+  }
+
+  .tour__programm .container .white-bg-square img {
+    max-width: 250px;
+  }
+
+}
